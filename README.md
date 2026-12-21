@@ -7,9 +7,8 @@
 
 ## 1. Permasalahan
 
-Penyakit tanaman dapat menurunkan hasil panen petani, tetapi tidak semua petani punya akses ke ahli penyakit tanaman untuk memeriksa daun yang sakit. Jika penyakit bisa dikenali otomatis dari foto daun menggunakan ponsel, petani bisa mengambil tindakan lebih cepat.
+Meskipun bahasa Indonesia adalah bahasa keempat terbesar di internet, kemajuan riset NLP-nya lambat karena dataset yang tersedia sedikit, tersebar, dan tidak memiliki pembagian data resmi. Akibatnya, hasil penelitian sulit dibandingkan dan diulang (reproduce) oleh peneliti lain.
 
-**Jenis data:** gambar
 
 ## 2. Referensi
 
@@ -23,7 +22,7 @@ Penyakit tanaman dapat menurunkan hasil panen petani, tetapi tidak semua petani 
 
 ## 3. Metode
 
-Paper ini memakai **Deep Learning**, yaitu Convolutional Neural Network (CNN) dengan dua arsitektur: AlexNet dan GoogLeNet. CNN dipilih karena mampu mempelajari ciri-ciri gambar (warna, bercak, tekstur daun) secara otomatis, tanpa harus ditentukan manual seperti pada Machine Learning klasik.
+Paper ini memakai Transformer pra-latih kontekstual, yaitu IndoBERT (berbasis BERT) dan IndoBERT-lite (berbasis ALBERT) yang dilatih pada korpus Indo4B (~3,58 miliar kata). Pendekatan ini dipilih karena mampu memahami makna kata sesuai konteks kalimatnya secara otomatis, jauh mengungguli word embedding klasik seperti fastText.
 
 ## 4. Alur Proses
 
