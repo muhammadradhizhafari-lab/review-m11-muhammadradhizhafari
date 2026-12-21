@@ -35,19 +35,19 @@ Paper ini memakai **Deep Learning**, yaitu Convolutional Neural Network (CNN) de
 
 4. Evaluasi: kinerja diukur dengan macro-averaged F1 dan dirilis bersama kerangka kerja serta papan peringkat publik (IndoBenchmark); rata-rata terbaik mencapai 88,43% pada klasifikasi (IndoBERT-LARGE) dan 81,92% pada pelabelan urutan (XLM-R-LARGE).
 
-5. Kelebihan
+## 5. Kelebihan
 
 1. Mencakup 12 tugas NLU bahasa Indonesia lintas domain dan gaya bahasa (formal serta colloquial) dengan pembagian data yang terstandar.
 2. Korpus Indo4B (≈ 23,43 GB / 3,58 miliar kata) terbukti lebih efektif dibanding Common Crawl Indonesia yang jauh lebih besar dalam eksperimen fastText.
 3. IndoBERT unggul rata-rata pada klasifikasi semantik meski ukurannya 40–60% lebih ringkas dari model multibahasa, sementara IndoBERT-lite menawarkan efisiensi parameter yang kuat.
 4. Kode, baseline, kerangka evaluasi, dan papan peringkat dirilis terbuka untuk mendukung reproduktibilitas.
 
-6. Keterbatasan
+## 6. Keterbatasan
 1. Pada beberapa tugas pelabelan urutan yang sarat istilah asing/serapan (seperti POSP, NERGrit, dan FacQA), IndoBERT masih tertinggal dari model multibahasa (XLM-R).
 2. Data Twitter dalam Indo4B tidak dibagikan secara publik karena pembatasan kebijakan platform.
 3. Pelatihan varian large (seperti IndoBERT-liteLARGE) masih terkendala komputasi sehingga ukuran batch harus diturunkan.
 
-7. Insight
+## 7. Insight
 Keunggulan model monolingual sangat terasa pada pemahaman semantik bahasa Indonesia, tetapi istilah asing atau entitas lintas domain tetap menuntut perhatian khusus. Untuk mini project, saya perlu menyelaraskan pilihan model dengan karakteristik tugas—misalnya memakai IndoBERT untuk klasifikasi/sentimen bahasa Indonesia, mempertimbangkan model multibahasa jika teks penuh istilah asing, serta menguji efisiensi ukuran model sebelum deployment.
 
 ## 8. Uji Coba di Google Colab
